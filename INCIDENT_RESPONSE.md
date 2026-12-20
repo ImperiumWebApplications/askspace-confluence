@@ -1,7 +1,7 @@
 # Security Incident Response Plan — AskSpace Software
 
 **Applies to:** `AskSpace - Questions & FAQ for Confluence` (`app.askspace.confluence.qa`)  
-**Security Contact:** Aditya Singh (`support@askspace.app` · Atlassian Ecosystem Portal: `adityasingh222247@gmail.com`)  
+**Security Contact:** AskSpace Software (`support@askspace.app`)  
 **Effective Date:** November 24, 2026  
 **Architecture Baseline:** 100% Native Atlassian Forge (`nodejs22.x` + Forge SQL, zero external servers, zero external egress, zero third-party subprocessors).
 
@@ -17,7 +17,7 @@ This Incident Response Plan establishes the procedures AskSpace Software follows
 
 ## 2. Roles & Escalation Contacts
 
-- **Incident Commander & Security Contact:** Aditya Singh (Primary & Security role on Partner ID `1068150190`, active account on `ecosystem.atlassian.net`).
+- **Incident Commander & Security Contact:** AskSpace Software (primary and security contact on the Atlassian partner profile).
 - **Public Reporting Channel:** `support@askspace.app` and https://askspace.app/support.html (acknowledgement target: within **24 hours** for Critical/High security reports).
 - **Atlassian Escalation Channel:** Atlassian Marketplace Security (`AMS`) / Developer & Marketplace Support Portal (`ecosystem.atlassian.net`).
 
@@ -42,7 +42,7 @@ Aligned with Atlassian Marketplace Security Bug Fix SLAs:
 Security reports may arrive via `support@askspace.app`, Atlassian Marketplace Security (`AMS` tickets on `ecosystem.atlassian.net`), customer reports, or automated `npm audit` / `forge lint` scans. Every report is logged immediately with receipt timestamp, reporter, affected version, and initial severity.
 
 ### Phase 2: Triage & Validation
-1. Reproduce the issue in the isolated `development` Forge environment (`adityasingh222247.atlassian.net`) — never test exploits against customer sites.
+1. Reproduce the issue in the isolated `development` Forge environment (a separate test site) — never test exploits against customer sites.
 2. Confirm blast radius: affected Forge versions, scopes, SQL tables, and whether any End-User Data was accessed or modified without authorization.
 3. Inspect Forge runtime logs via `forge logs -e production` (without exporting or exposing sensitive customer content).
 

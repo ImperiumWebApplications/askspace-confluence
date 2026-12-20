@@ -84,7 +84,7 @@ Everything below is formatted to pass Atlassian Marketplace Partner Review and P
 ## 6. Exact End-to-End Deploy & Launch Commands (Run After `forge login`)
 
 ```bash
-cd /Users/adityasingh/.gemini/antigravity/scratch/askspace-confluence
+cd askspace-confluence
 export NVM_DIR="$HOME/.nvm" && . "$NVM_DIR/nvm.sh" && nvm use 22
 
 # 1. Authenticate with your Atlassian Developer account (API token from id.atlassian.com/manage-profile/security/api-tokens)
